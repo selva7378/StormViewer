@@ -1,0 +1,19 @@
+//
+//  ViewController.swift
+//  Project1
+//
+//  Created by Remitbee on 23/11/26.
+//
+
+import UIKit
+
+class ViewController: UIViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view.
+    }
+
+
+}
+
