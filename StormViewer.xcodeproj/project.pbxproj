@@ -7,26 +7,26 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		B726358430B48F5A007F6134 /* Project1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Project1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B726358430B48F5A007F6134 /* StormViewer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StormViewer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		B726359630B48F5E007F6134 /* Exceptions for "Project1" folder in "Project1" target */ = {
+		B726359630B48F5E007F6134 /* Exceptions for "StormViewer" folder in "StormViewer" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = B726358330B48F5A007F6134 /* Project1 */;
+			target = B726358330B48F5A007F6134 /* StormViewer */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		B726358630B48F5A007F6134 /* Project1 */ = {
+		B726358630B48F5A007F6134 /* StormViewer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				B726359630B48F5E007F6134 /* Exceptions for "Project1" folder in "Project1" target */,
+				B726359630B48F5E007F6134 /* Exceptions for "StormViewer" folder in "StormViewer" target */,
 			);
-			path = Project1;
+			path = StormViewer;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -45,7 +45,7 @@
 		B726357B30B48F5A007F6134 = {
 			isa = PBXGroup;
 			children = (
-				B726358630B48F5A007F6134 /* Project1 */,
+				B726358630B48F5A007F6134 /* StormViewer */,
 				B726358530B48F5A007F6134 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,7 +53,7 @@
 		B726358530B48F5A007F6134 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				B726358430B48F5A007F6134 /* Project1.app */,
+				B726358430B48F5A007F6134 /* StormViewer.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		B726358330B48F5A007F6134 /* Project1 */ = {
+		B726358330B48F5A007F6134 /* StormViewer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B726359730B48F5E007F6134 /* Build configuration list for PBXNativeTarget "Project1" */;
+			buildConfigurationList = B726359730B48F5E007F6134 /* Build configuration list for PBXNativeTarget "StormViewer" */;
 			buildPhases = (
 				B726358030B48F5A007F6134 /* Sources */,
 				B726358130B48F5A007F6134 /* Frameworks */,
@@ -74,13 +74,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B726358630B48F5A007F6134 /* Project1 */,
+				B726358630B48F5A007F6134 /* StormViewer */,
 			);
-			name = Project1;
+			name = StormViewer;
 			packageProductDependencies = (
 			);
-			productName = Project1;
-			productReference = B726358430B48F5A007F6134 /* Project1.app */;
+			productName = StormViewer;
+			productReference = B726358430B48F5A007F6134 /* StormViewer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -98,7 +98,7 @@
 					};
 				};
 			};
-			buildConfigurationList = B726357F30B48F5A007F6134 /* Build configuration list for PBXProject "Project1" */;
+			buildConfigurationList = B726357F30B48F5A007F6134 /* Build configuration list for PBXProject "StormViewer" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				B726358330B48F5A007F6134 /* Project1 */,
+				B726358330B48F5A007F6134 /* StormViewer */,
 			);
 		};
 /* End PBXProject section */
@@ -147,7 +147,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = S7TCM9XQ43;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Project1/Info.plist;
+				INFOPLIST_FILE = StormViewer/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -158,7 +158,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.selvaganesh7378.Project1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.selvaganesh7378.StormViewer;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -179,7 +179,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = S7TCM9XQ43;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Project1/Info.plist;
+				INFOPLIST_FILE = StormViewer/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -190,7 +190,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.selvaganesh7378.Project1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.selvaganesh7378.StormViewer;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -326,7 +326,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		B726357F30B48F5A007F6134 /* Build configuration list for PBXProject "Project1" */ = {
+		B726357F30B48F5A007F6134 /* Build configuration list for PBXProject "StormViewer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				B726359A30B48F5E007F6134 /* Debug */,
@@ -335,7 +335,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		B726359730B48F5E007F6134 /* Build configuration list for PBXNativeTarget "Project1" */ = {
+		B726359730B48F5E007F6134 /* Build configuration list for PBXNativeTarget "StormViewer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				B726359830B48F5E007F6134 /* Debug */,
