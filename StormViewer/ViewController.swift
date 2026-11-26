@@ -29,6 +29,7 @@ class ViewController: UITableViewController {
             }
         }
         
+        pictures.sort()
         print(pictures)
     }
     
@@ -48,6 +49,8 @@ class ViewController: UITableViewController {
         if let vc = storyboard?.instantiateViewController(withIdentifier: "Detail") as? DetailViewController {
             // 2: success! Set its selectedImage property
             vc.selectedImage = pictures[indexPath.row]
+            vc.selectedPictureNumber = indexPath.row + 1
+            vc.totalPictures = pictures.count
 
             // 3: now push it onto the navigation controller
             navigationController?.pushViewController(vc, animated: true)
