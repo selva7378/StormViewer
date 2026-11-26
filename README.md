@@ -9,7 +9,9 @@ StormViewer loads bundled storm photography from the app bundle using `FileManag
 ## 📱 Preview
 
 <p align="center">
-  <img src="screenshots/screenshot.png" alt="StormViewer App Screenshot" width="300" />
+  <img src="screenshots/screenshot.png" alt="StormViewer List View" width="280" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/detail.png" alt="StormViewer Detail View" width="280" />
 </p>
 
 ---
