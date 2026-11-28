@@ -15,7 +15,12 @@ class ViewController: UITableViewController {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
         title = "Storm Viewer"
-        navigationController?.navigationBar.prefersLargeTitles = true 
+        navigationController?.navigationBar.prefersLargeTitles = true
+        navigationItem.rightBarButtonItem = UIBarButtonItem(
+            barButtonSystemItem: .action,
+            target: self,
+            action: #selector(recommendTapped)
+        )
         
         
         let fm = FileManager.default
@@ -55,6 +60,13 @@ class ViewController: UITableViewController {
             // 3: now push it onto the navigation controller
             navigationController?.pushViewController(vc, animated: true)
         }
+    }
+
+    @objc func recommendTapped() {
+        let recommendation = "Check out Storm Viewer — a great app for browsing storm photos!"
+        let vc = UIActivityViewController(activityItems: [recommendation], applicationActivities: [])
+        vc.popoverPresentationController?.barButtonItem = navigationItem.rightBarButtonItem
+        present(vc, animated: true)
     }
 
 
