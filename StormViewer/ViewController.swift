@@ -23,19 +23,22 @@ class ViewController: UITableViewController {
         )
         
         
-        let fm = FileManager.default
-        let path = Bundle.main.resourcePath!
-        let items = try! fm.contentsOfDirectory(atPath: path)
+        DispatchQueue.global(qos: .userInitiated).async { [weak self] in
+            let fm = FileManager.default
+            guard let path = Bundle.main.resourcePath,
+                  let items = try? fm.contentsOfDirectory(atPath: path) else { return }
 
-        for item in items {
-            if item.hasPrefix("nssl") {
-                // this is a picture to load!
-                pictures.append(item)
+            var loadedPictures = [String]()
+            for item in items where item.hasPrefix("nssl") {
+                loadedPictures.append(item)
+            }
+            loadedPictures.sort()
+
+            DispatchQueue.main.async {
+                self?.pictures = loadedPictures
+                self?.tableView.reloadData()
             }
         }
-        
-        pictures.sort()
-        print(pictures)
     }
     
     override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
